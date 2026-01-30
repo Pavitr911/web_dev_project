@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<style>
+    body {
+
+        background-color: lightblue;
+    }
+
+    .container {
+
+        display: flex;
+        margin: 25px;
+        padding: 25px;
+        margin: 3px;
+    }
+
+    .form {
+        background-color: white;
+        padding: 20px;
+        border-radius: 5px;
+        width: 300px;
+    }
+
+    input {
+        width: 100px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border-radius: 3px;
+    }
+</style>
+
+<body>
+    <h1>Smart Event Dashboard</h1>
+    <div class="container">
+        <form id="eventform">
+            <h2>Add New Event</h2>
+            <label>Event Title:</label>
+            <input type="text" placeholder="Enter Event title">
+            <br>
+            <label>Event Date:</label>
+            <input type="date" name="date">
+            <br>
+            <label>Category:</label>
+            <input type="category" placeholder="Category">
+            <br>
+            <label>description:</label>
+            <br>
+            <textarea placeholder="description"></textarea>
+            <br>
+            <button type="submit">Add Event</button>
+        </form>
+    </div>
+
+    <div class="eventcontainer">
+        <h2>My Events</h2>
+
+    </div>
+
+    <div class="demo">
+        <h2>DOM Manipulation Demo</h2>
+    </div>
+
+</body>
+
+</html>
+<script>
+    const form = document.querySelector("eventform")
+
+    const eventlist = document.querySelector(".demo")
+
+    form.addEventListener("submit",one)
+    function one(){
+        const title = document.querySelector(".title").value;
+        const date = document.querySelector(".date").value;
+        const category = document.querySelector(".category").value;
+        const description = document.querySelector(".description").value;
+    }   
+
+
+
+    eventlist.addEventListener("onclick",two)
+    function two(){
+        form.remove()
+    }
+</script>
